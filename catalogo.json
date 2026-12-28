@@ -1,0 +1,63 @@
+[
+  {
+    "id": "prisioneros_1984",
+    "artista": "Los Prisioneros",
+    "album": "La Voz de los '80",
+    "anio": "1984",
+    "genero": "Latino",
+    "descripcion": "Álbum debut de la banda chilena Los Prisioneros, publicado el 13 de diciembre de 1984. Grabado de forma independiente con una estética punk y new wave, se convirtió en un hito fundamental del rock latinoamericano.",
+    "caratula": "https://archive.org/download/05-sexo_202612/frontal.jpg",
+    "canciones": [
+      {
+        "titulo": "La Voz de los '80",
+        "duracion": "04:12",
+        "url": "https://archive.org/download/05-sexo_202612/01%20-%20La%20Voz%20de%20los%2080.mp3"
+      },
+      {
+        "titulo": "Brigada de Negro",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/05-sexo_202612/02%20-%20Brigada%20de%20Negro.mp3"
+      },
+      {
+        "titulo": "Latinoamérica es un pueblo al sur de EEUU",
+        "duracion": "04:05",
+        "url": "https://archive.org/download/05-sexo_202612/03%20-%20Latinoamerica%20es%20un%20pueblo%20al%20sur%20de%20EEUU.mp3"
+      },
+      {
+        "titulo": "Eve-Evelyn",
+        "duracion": "04:27",
+        "url": "https://archive.org/download/05-sexo_202612/04%20-%20Eve-Evelyn.mp3"
+      },
+      {
+        "titulo": "Sexo",
+        "duracion": "04:38",
+        "url": "https://archive.org/download/05-sexo_202612/05%20-%20Sexo.mp3"
+      },
+      {
+        "titulo": "Quién mató a Marilyn",
+        "duracion": "03:09",
+        "url": "https://archive.org/download/05-sexo_202612/06%20-%20Quien%20mato%20a%20Marilyn.mp3"
+      },
+      {
+        "titulo": "Paramar",
+        "duracion": "03:45",
+        "url": "https://archive.org/download/05-sexo_202612/07%20-%20Paramar.mp3"
+      },
+      {
+        "titulo": "No necesitamos banderas",
+        "duracion": "05:12",
+        "url": "https://archive.org/download/05-sexo_202612/08%20-%20No%20necesitamos%20Banderas.mp3"
+      },
+      {
+        "titulo": "https://archive.org/download/05-sexo_202612/09%20-%20Mentalidad%20Televisiva.mp3",
+        "duracion": "04:19",
+        "url": "https://archive.org"
+      },
+      {
+        "titulo": "https://archive.org/download/05-sexo_202612/10%20-%20Nunca%20quedas%20mal%20con%20nadie.mp3",
+        "duracion": "04:19",
+        "url": "https://archive.org"
+      }
+    ]
+  }
+]
