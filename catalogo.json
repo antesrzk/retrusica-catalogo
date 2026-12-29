@@ -552,7 +552,73 @@
         "letra": "Letra por agregar..."
       }
     ]
+  },
+    {
+    "id": "soda_1988",
+    "artista": "Soda Stereo",
+    "album": "Doble Vida",
+    "anio": "1988",
+    "genero": "Latino",
+    "descripcion": "Cuarto álbum de estudio de la banda argentina Soda Stereo, publicado en septiembre de 1988. Producido por Carlos Alomar en Nueva York, incorporó sonidos de funk, soul y rock alternativo con clásicos como 'En la ciudad de la furia', 'Picnic en el 4° B' y 'Lo que sangra (La cúpula)'.",
+    "caratula": "https://archive.org/download/doble-vida_202509/doble%20vida.jpg",
+    "canciones": [
+      {
+        "titulo": "Picnic en el 4° B",
+        "duracion": "03:43",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%281%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "En la ciudad de la furia",
+        "duracion": "05:51",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%282%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Lo que sangra (La cúpula)",
+        "duracion": "04:35",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%283%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "En el borde",
+        "duracion": "04:46",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%284%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Languis",
+        "duracion": "04:01",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%285%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Día común - Doble vida",
+        "duracion": "04:40",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%286%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Corazón delator",
+        "duracion": "05:15",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%287%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "El ritmo de tus ojos",
+        "duracion": "03:58",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%288%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Terapia de amor intensiva",
+        "duracion": "05:40",
+        "url": "https://archive.org/download/doble-vida_202509/Soda%20Stereo%20-%20Doble%20Vida%20-%20Track%20%289%29.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
 
