@@ -688,7 +688,91 @@
         "letra": "Letra por agregar..."
       }
     ]
+  },
+    {
+    "id": "soda_1992",
+    "artista": "Soda Stereo",
+    "album": "Dynamo",
+    "anio": "1992",
+    "genero": "Latino",
+    "descripcion": "Sexto álbum de estudio de la banda argentina Soda Stereo, publicado en octubre de 1992. Con una fuerte influencia del shoegaze, el noise rock y la música electrónica, destaca por canciones como 'Primavera 0', 'En remolinos' y 'Toma la ruta'.",
+    "caratula": "https://archive.org/download/dynamo_202512/dynamo.jpg",
+    "canciones": [
+      {
+        "titulo": "Secuencia inicial",
+        "duracion": "03:53",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2801%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Toma la ruta",
+        "duracion": "04:29",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2802%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "En remolinos",
+        "duracion": "04:39",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2803%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Primavera 0",
+        "duracion": "03:41",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2804%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Camaleón",
+        "duracion": "04:41",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2805%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Luna roja",
+        "duracion": "05:34",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2806%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Sweet Sahumerio",
+        "duracion": "06:03",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2807%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Ameba",
+        "duracion": "04:19",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2808%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Nuestra fe",
+        "duracion": "06:38",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2809%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Claroscuro",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2810%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Fue",
+        "duracion": "03:52",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2811%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Texturas",
+        "duracion": "04:42",
+        "url": "https://archive.org/download/dynamo_202512/Soda%20Stereo%20-%20Dynamo%20-%20Track%20%2812%29.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
 
