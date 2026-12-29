@@ -771,7 +771,91 @@
         "letra": "Letra por agregar..."
       }
     ]
+  },
+    {
+    "id": "soda_1995",
+    "artista": "Soda Stereo",
+    "album": "Sueño Stereo",
+    "anio": "1995",
+    "genero": "Latino",
+    "descripcion": "Séptimo y último álbum de estudio de la banda argentina Soda Stereo, publicado en junio de 1995. Fusiona rock alternativo, psicodelia, electrónica y arreglos orquestales en clásicos como 'Ella usó mi cabeza como un revólver', 'Zoom' y 'Disco eterno'.",
+    "caratula": "https://archive.org/download/sodastereosuenostereo1998/Sue%C3%B1o%20Stereo.png",
+    "canciones": [
+      {
+        "titulo": "Ella usó mi cabeza como un revólver",
+        "duracion": "04:32",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/01%20-%20Ella%20Uso%20Mi%20Cabeza%20Como%20Un%20Revolver.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Disco eterno",
+        "duracion": "05:46",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/02%20-%20Disco%20Eterno.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Zoom",
+        "duracion": "03:26",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/03%20-%20Zoom.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Ojo de tormenta",
+        "duracion": "04:33",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/04%20-%20Ojo%20De%20Tormenta.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Efecto Doppler",
+        "duracion": "05:28",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/05%20-%20Efecto%20Doppler.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Paseando por Roma",
+        "duracion": "03:36",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/06%20-%20Paseando%20Por%20Roma.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Pasos",
+        "duracion": "03:53",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/07%20-%20Pasos.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Ángel eléctrico",
+        "duracion": "04:37",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/08%20-%20Angel%20Electrico.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Crema de estrellas",
+        "duracion": "04:51",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/09%20-%20Crema%20De%20Estrellas.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Planta",
+        "duracion": "04:54",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/10%20-%20Planta.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "X-Playo",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/11%20-%20X%20-%20Playo.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Moirè",
+        "duracion": "03:55",
+        "url": "https://archive.org/download/sodastereosuenostereo1998/12%20-%20Moire.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
 
