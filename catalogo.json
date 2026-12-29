@@ -617,7 +617,79 @@
         "letra": "Letra por agregar..."
       }
     ]
+  },
+    {
+    "id": "soda_1990",
+    "artista": "Soda Stereo",
+    "album": "Canción Animal",
+    "anio": "1990",
+    "genero": "Latino",
+    "descripcion": "Quinto álbum de estudio de la banda argentina Soda Stereo, publicado en agosto de 1990. Considerado una obra cumbre del rock en español, destaca por su sonido crudo de guitarras con clásicos como 'De música ligera', 'Té para tres' y 'Entre caníbales'.",
+    "caratula": "https://archive.org/download/soda-stereo-cancion-animal-track-07/cancion%20animal.jpg",
+    "canciones": [
+      {
+        "titulo": "(En) El séptimo día",
+        "duracion": "04:25",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2801%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Un millón de años luz",
+        "duracion": "05:05",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2802%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Canción animal",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2803%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "1990",
+        "duracion": "03:41",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2804%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Sueles dejarme solo",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2805%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "De música ligera",
+        "duracion": "03:33",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2806%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Hombre al agua",
+        "duracion": "05:54",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2807%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Entre caníbales",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2808%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Té para tres",
+        "duracion": "02:27",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2809%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Cae el sol",
+        "duracion": "04:25",
+        "url": "https://archive.org/download/soda-stereo-cancion-animal-track-07/Soda%20Stereo%20-%20Canci%C3%B3n%20Animal%20-%20Track%20%2810%29.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
 
