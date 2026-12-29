@@ -336,7 +336,85 @@
 
       }
     ]
+  },
+    {
+    "id": "soda_1984",
+    "artista": "Soda Stereo",
+    "album": "Soda Stereo",
+    "anio": "1984",
+    "genero": "Latino",
+    "descripcion": "Álbum debut de la banda argentina Soda Stereo, publicado en agosto de 1984. Con un sonido fresco de new wave, post-punk y ska producido por Federico Moura, presentó éxitos como 'Sobredosis de TV', 'Te hacen falta vitaminas' y 'Trátame suavemente'.",
+    "caratula": "https://archive.org/download/sodastereo-album/Album%20Cover.jpg",
+    "canciones": [
+      {
+        "titulo": "¿Por qué no puedo ser del Jet-Set?",
+        "duracion": "02:21",
+        "url": "https://archive.org/download/sodastereo-album/01.%20%C2%BFPor%20Qu%C3%A9%20No%20Puedo%20Ser%20del%20Jet-Set.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Sobredosis de TV",
+        "duracion": "04:10",
+        "url": "https://archive.org/download/sodastereo-album/02.%20Sobredosis%20de%20TV.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Te hacen falta vitaminas",
+        "duracion": "02:40",
+        "url": "https://archive.org/download/sodastereo-album/03.%20Te%20Hacen%20Falta%20Vitaminas.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Trátame suavemente",
+        "duracion": "03:22",
+        "url": "https://archive.org/download/sodastereo-album/04.%20Tr%C3%A1tame%20Suavemente.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Dietético",
+        "duracion": "03:48",
+        "url": "https://archive.org/download/sodastereo-album/05.%20Diet%C3%A9tico.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Tele-Ka",
+        "duracion": "02:27",
+        "url": "https://archive.org/download/sodastereo-album/06.%20Tele-Ka.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Ni un segundo",
+        "duracion": "03:26",
+        "url": "https://archive.org/download/sodastereo-album/07.%20Ni%20Un%20Segundo.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Un misil en mi placard",
+        "duracion": "03:07",
+        "url": "https://archive.org/download/sodastereo-album/08.%20Un%20Misil%20en%20Mi%20Placard.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "El tiempo es dinero",
+        "duracion": "02:55",
+        "url": "https://archive.org/download/sodastereo-album/09.%20El%20Tiempo%20Es%20Dinero.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Afrodisíacos",
+        "duracion": "04:21",
+        "url": "https://archive.org/download/sodastereo-album/10.%20Afrodis%C3%ADacos.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Mi novia tiene bíceps",
+        "duracion": "02:24",
+        "url": "https://archive.org/download/sodastereo-album/11.%20Mi%20Novia%20Tiene%20B%C3%ADceps.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
   ]
