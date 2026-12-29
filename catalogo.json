@@ -493,7 +493,67 @@
         "letra": "Letra por agregar..."
       }
     ]
+  },
+    {
+    "id": "soda_1986",
+    "artista": "Soda Stereo",
+    "album": "Signos",
+    "anio": "1986",
+    "genero": "Latino",
+    "descripcion": "Tercer álbum de estudio de la banda argentina Soda Stereo, publicado en noviembre de 1986. Con una atmósfera más oscura, madura y sofisticada, incluye himnos fundamentales del rock en español como 'Persiana americana', 'Prófugos' y 'Signos'.",
+    "caratula": "https://archive.org/download/signos_202509/folder.jpg",
+    "canciones": [
+      {
+        "titulo": "Sin sobresaltos",
+        "duracion": "04:23",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%281%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "El rito",
+        "duracion": "06:06",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%282%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Prófugos",
+        "duracion": "05:18",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%283%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "No existes",
+        "duracion": "04:41",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%284%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Persiana americana",
+        "duracion": "04:52",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%285%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "En camino",
+        "duracion": "04:30",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%286%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Signos",
+        "duracion": "05:15",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%287%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Final caja negra",
+        "duracion": "05:42",
+        "url": "https://archive.org/download/signos_202509/Soda%20Stereo%20-%20Signos%20-%20Track%20%288%29.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
 
