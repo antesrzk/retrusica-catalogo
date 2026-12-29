@@ -414,7 +414,79 @@
         "letra": "Letra por agregar..."
       }
     ]
+  },
+    {
+    "id": "soda_1985",
+    "artista": "Soda Stereo",
+    "album": "Nada Personal",
+    "anio": "1985",
+    "genero": "Latino",
+    "descripcion": "Segundo álbum de estudio de la banda argentina Soda Stereo, publicado en noviembre de 1985. Con un sonido más sofisticado y bailable, consolidó su éxito masivo en Latinoamérica gracias a clásicos como 'Cuando pase el temblor', 'Juegos de seducción' y 'Nada personal'.",
+    "caratula": "https://archive.org/download/ss_np/cover.jpg",
+    "canciones": [
+      {
+        "titulo": "Nada personal",
+        "duracion": "04:52",
+        "url": "https://archive.org/download/ss_np/01%20-%20Nada%20Personal%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Si no fuera por...",
+        "duracion": "03:27",
+        "url": "https://archive.org/download/ss_np/02%20-%20Si%20No%20Fuera%20Por...%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Cuando pase el temblor",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/ss_np/03%20-%20Cuando%20Pase%20El%20Temblor%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Danza rota",
+        "duracion": "03:33",
+        "url": "https://archive.org/download/ss_np/04%20-%20Danza%20Rota%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "El cuerpo del delito",
+        "duracion": "03:46",
+        "url": "https://archive.org/download/ss_np/05%20-%20El%20Cuerpo%20Del%20Delito%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Juegos de seducción",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/ss_np/06%20-%20Juegos%20De%20Seducci%C3%B3n%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Estoy azulado",
+        "duracion": "05:17",
+        "url": "https://archive.org/download/ss_np/07%20-%20Estoy%20Azulado%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Observándonos (Satélites)",
+        "duracion": "03:06",
+        "url": "https://archive.org/download/ss_np/08%20-%20Observ%C3%A1ndonos%20%28Sat%C3%A9lites%29%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Imágenes retro",
+        "duracion": "03:50",
+        "url": "https://archive.org/download/ss_np/09%20-%20Im%C3%A1genes%20Retro%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      },
+      {
+        "titulo": "Ecos",
+        "duracion": "04:57",
+        "url": "https://archive.org/download/ss_np/10%20-%20Ecos%20%28Remasterizado%202007%29.mp3",
+        "letra": "Letra por agregar..."
+      }
+    ]
   }
+
 
 
 
