@@ -1059,84 +1059,95 @@
     }
   ]
 },
-
-
-      {
-      "id": "stone-temple-pilots-purple",
-      "artista": "Stone Temple Pilots",
-      "album": "Purple",
-      "anio": "1994",
-      "categoria": "Anglo",
-      "caratula": "https://archive.org/download/purple-stp/Purple.jpg",
-      "canciones": [
-        {
-          "titulo": "Meat Plow",
-          "url": "https://archive.org/download/purple-stp/01%20-%20Meat%20Plow.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Vasoline",
-          "url": "https://archive.org/download/purple-stp/02%20-%20Vasoline.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Lounge Fly",
-          "url": "https://archive.org/download/purple-stp/03%20-%20Lounge%20Fly.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Interstate Love Song",
-          "url": "https://archive.org/download/purple-stp/04%20-%20Interstate%20Love%20Song.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Still Remains",
-          "url": "https://archive.org/download/purple-stp/05%20-%20Still%20Remains.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Pretty Penny",
-          "url": "https://archive.org/download/purple-stp/06%20-%20Pretty%20Perry.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Silvergun Superman",
-          "url": "https://archive.org/download/purple-stp/07%20-%20Silvergun%20Superman.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Big Empty",
-          "url": "https://archive.org/download/purple-stp/08%20-%20Big%20Empty.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Unglued",
-          "url": "https://archive.org/download/purple-stp/09%20-%20Ungived.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Army Ants",
-          "url": "https://archive.org/download/purple-stp/10%20-%20Army%20Ants.mp3",
-          "letra": "",
-          "acordes": []
-        },
-        {
-          "titulo": "Kitchenware & Candybars",
-          "url": "https://archive.org/download/purple-stp/11%20-%20Kitchenware%20%26%20Candybars.mp3",
-          "letra": "",
-          "acordes": []
-        }
-      ]
+{
+  "id": "stp_1994",
+  "artista": "Stone Temple Pilots",
+  "album": "Purple",
+  "anio": "1994",
+  "genero": "Anglo",
+  "descripcion": "Segundo álbum de estudio de la banda estadounidense Stone Temple Pilots, publicado en junio de 1994. Consolidó el éxito internacional del grupo con sencillos como 'Vasoline', 'Interstate Love Song' y 'Big Empty'.",
+  "caratula": "https://archive.org/download/purple-stp/Purple.jpg",
+  "canciones": [
+    {
+      "titulo": "Meatplow",
+      "duracion": "03:37",
+      "url": "https://archive.org/download/purple-stp/01%20-%20Meat%20Plow.mp3",
+      "letra": "",
+      "acordes": []
     },
+    {
+      "titulo": "Vasoline",
+      "duracion": "02:56",
+      "url": "https://archive.org/download/purple-stp/02%20-%20Vasoline.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Lounge Fly",
+      "duracion": "05:18",
+      "url": "https://archive.org/download/purple-stp/03%20-%20Lounge%20Fly.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Interstate Love Song",
+      "duracion": "03:14",
+      "url": "https://archive.org/download/purple-stp/04%20-%20Interstate%20Love%20Song.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Still Remains",
+      "duracion": "03:33",
+      "url": "https://archive.org/download/purple-stp/05%20-%20Still%20Remains.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Pretty Penny",
+      "duracion": "03:42",
+      "url": "https://archive.org/download/purple-stp/06%20-%20Pretty%20Perry.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Silvergun Superman",
+      "duracion": "05:16",
+      "url": "https://archive.org/download/purple-stp/07%20-%20Silvergun%20Superman.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Big Empty",
+      "duracion": "04:54",
+      "url": "https://archive.org/download/purple-stp/08%20-%20Big%20Empty.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Unglued",
+      "duracion": "02:35",
+      "url": "https://archive.org/download/purple-stp/09%20-%20Ungived.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Army Ants",
+      "duracion": "03:46",
+      "url": "https://archive.org/download/purple-stp/10%20-%20Army%20Ants.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Kitchenware & Candybars",
+      "duracion": "08:06",
+      "url": "https://archive.org/download/purple-stp/11%20-%20Kitchenware%20%26%20Candybars.mp3",
+      "letra": "",
+      "acordes": []
+    }
+  ]
+},
+
      {
   "id": "stp_1992",
   "artista": "Stone Temple Pilots",
