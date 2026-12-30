@@ -860,7 +860,7 @@
   "id": "charly-garcia-piano-bar",
   "artista": "Charly García",
   "album": "Piano Bar",
-  "anio": 1984,
+  "anio": "1984",
   "genero": "Latino",
   "caratula": "https://archive.org/download/10-total-interferencia/Frontal.jpg",
   "canciones": [
@@ -877,7 +877,8 @@
         { "tiempoMs": 22000, "nombre": "F", "trastes": "133211" },
         { "tiempoMs": 25800, "nombre": "Bb", "trastes": "x13331" },
         { "tiempoMs": 27700, "nombre": "Bb/C", "trastes": "x3x331" },
-        { "tiempoMs": 29500, "nombre": "F", "trastes": "133211" }
+        { "tiempoMs": 29500, "nombre": "F", "trastes": "133211" },
+        
       ]
     },
     {
