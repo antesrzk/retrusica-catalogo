@@ -1569,7 +1569,129 @@
       "acordes": []
     }
   ]
-}
+},
+  {
+  "id": "los_prisioneros_1996_cd2",
+  "artista": "Los Prisioneros",
+  "album": "Ni Por La Fuerza (Disco 2)",
+  "anio": "1996",
+  "genero": "Latino",
+  "descripcion": "Segundo disco del álbum recopilatorio doble 'Ni por la razón, ni por la fuerza' de Los Prisioneros (1996), que reúne clásicos esenciales junto a demos y rarezas de sus primeras etapas.",
+  "caratula": "https://archive.org/download/ni-por-la-fuerza/AlbunArtLarge.jpg",
+  "canciones": [
+    {
+      "titulo": "We Are Sudamerican Rockers",
+      "duracion": "03:36",
+      "url": "https://archive.org/download/ni-por-la-fuerza/01-We%20Are%20Sudamerican%20Rockers.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Por Qué No Se Van",
+      "duracion": "03:01",
+      "url": "https://archive.org/download/ni-por-la-fuerza/02-Por%20Que%20No%20Se%20Van.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "La Noche",
+      "duracion": "03:31",
+      "url": "https://archive.org/download/ni-por-la-fuerza/03-La%20Noche.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "En La Cripta",
+      "duracion": "02:13",
+      "url": "https://archive.org/download/ni-por-la-fuerza/04-En%20La%20Cripta.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Pa Pa Pa",
+      "duracion": "03:31",
+      "url": "https://archive.org/download/ni-por-la-fuerza/05-Pa%20Pa%20Pa.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "El Extremista",
+      "duracion": "01:36",
+      "url": "https://archive.org/download/ni-por-la-fuerza/06-El%20Extremista.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Latinoamérica Es Un Pueblo Al Sur De EEUU",
+      "duracion": "04:17",
+      "url": "https://archive.org/download/ni-por-la-fuerza/07-Latinoamerica%20Es%20Un%20Pueblo%20Al%20Sur%20De%20EEUU.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Los Cuatro Luchos",
+      "duracion": "02:20",
+      "url": "https://archive.org/download/ni-por-la-fuerza/08-Los%20Cuatro%20Luchos.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Corazones Rojos",
+      "duracion": "03:32",
+      "url": "https://archive.org/download/ni-por-la-fuerza/09-Corazones%20Rojos.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Muevan Las Industrias",
+      "duracion": "04:08",
+      "url": "https://archive.org/download/ni-por-la-fuerza/10-Muevan%20Las%20Industrias.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Quién Mató A Marilyn",
+      "duracion": "03:08",
+      "url": "https://archive.org/download/ni-por-la-fuerza/11-Quien%20Mato%20A%20Marilyn.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "King Kong El Mono",
+      "duracion": "01:21",
+      "url": "https://archive.org/download/ni-por-la-fuerza/12-King%20Kong%20El%20Mono.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Invitado De Honor",
+      "duracion": "01:21",
+      "url": "https://archive.org/download/ni-por-la-fuerza/13-Invitado%20De%20Honor.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Estrechez De Corazón",
+      "duracion": "06:21",
+      "url": "https://archive.org/download/ni-por-la-fuerza/14-Estrechez%20De%20Corazon.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Mi Profesor Se Está Volviendo Loco",
+      "duracion": "03:39",
+      "url": "https://archive.org/download/ni-por-la-fuerza/15-Mi%20Profesor%20Se%20Esta%20Volviendo%20Loco.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Rock On The Rocks",
+      "duracion": "03:54",
+      "url": "https://archive.org/download/ni-por-la-fuerza/16-Rock%20On%20The%20Rocks.mp3",
+      "letra": "",
+      "acordes": []
+    },
+
 
 
  
