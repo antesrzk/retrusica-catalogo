@@ -867,11 +867,21 @@
       "titulo": "Demoliendo Hoteles",
       "url": "https://archive.org/download/10-total-interferencia/01%20-%20Demoliendo%20Hoteles.mp3",
       "letra": "",
-      "acordes": []
+            "acordes": [
+        { "tiempoMs": 0, "nombre": "Dm", "trastes": "xx0231" },
+        { "tiempoMs": 14500, "nombre": "F", "trastes": "133211" },
+        { "tiempoMs": 18200, "nombre": "Bb", "trastes": "x13331" },
+        { "tiempoMs": 20100, "nombre": "C", "trastes": "x32010" },
+        { "tiempoMs": 22000, "nombre": "F", "trastes": "133211" },
+        { "tiempoMs": 25800, "nombre": "Bb", "trastes": "x13331" },
+        { "tiempoMs": 27700, "nombre": "Bb/C", "trastes": "x3x331" },
+        { "tiempoMs": 29500, "nombre": "F", "trastes": "133211" }
+      ]
+
     },
     {
       "titulo": "Promesas Sobre El Bidet",
-      "url": "https://archive.org/download/10-total-interferencia/02%20-%20Promesas%20Sobre%20El%20Bidet.mp3g",
+      "url": "https://archive.org/download/10-total-interferencia/02%20-%20Promesas%20Sobre%20El%20Bidet.mp3",
       "letra": "",
       "acordes": []
     },
