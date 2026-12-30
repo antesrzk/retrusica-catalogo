@@ -1104,7 +1104,90 @@
           "acordes": []
         }
       ]
+    },
+      {
+      "id": "stone-temple-pilots-core",
+      "artista": "Stone Temple Pilots",
+      "album": "Core",
+      "anio": "1992",
+      "categoria": "Anglo",
+      "caratula": "https://archive.org",
+      "canciones": [
+        {
+          "titulo": "Dead & Bloated",
+          "url": "https://archive.org/download/core-stp_202305/01%20Dead%20%26%20Bloated.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Sex Type Thing",
+          "url": "https://archive.org/download/core-stp_202305/02%20Sex%20Type%20Thing.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Wicked Garden",
+          "url": "https://archive.org/download/core-stp_202305/03%20Wicked%20Garden.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "No Memory",
+          "url": "https://archive.org/download/core-stp_202305/04%20No%20Memory.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Sin",
+          "url": "https://archive.org/download/core-stp_202305/05%20Sin.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Naked Sunday",
+          "url": "https://archive.org/download/core-stp_202305/06%20Naked%20Sunday.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Creep",
+          "url": "https://archive.org/download/core-stp_202305/07%20Creep.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Piece of Pie",
+          "url": "https://archive.org/download/core-stp_202305/08%20Piece%20of%20Pie.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Plush",
+          "url": "https://archive.org/download/core-stp_202305/09%20Plush.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Wet My Bed",
+          "url": "https://archive.org/download/core-stp_202305/10%20Wet%20My%20Bed.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Crackerman",
+          "url": "https://archive.org/download/core-stp_202305/11%20Crackerman.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Where the River Goes",
+          "url": "https://archive.org/download/core-stp_202305/12%20Where%20the%20River%20Goes.mp3",
+          "letra": "",
+          "acordes": []
+        }
+      ]
     }
+
 
 
 
