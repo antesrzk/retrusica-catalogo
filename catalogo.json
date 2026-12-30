@@ -1425,7 +1425,152 @@
       "acordes": []
     }
   ]
+},
+  {
+  "id": "los_prisioneros_1996",
+  "artista": "Los Prisioneros",
+  "album": "Ni Por La Razón, Ni Por La Fuerza",
+  "anio": "1996",
+  "genero": "Latino",
+  "descripcion": "Recopilatorio doble de Los Prisioneros lanzado en 1996 con éxitos, rarezas y tomas en vivo.",
+  "caratula": "https://archive.org/download/ni-por-la-razon/AlbunArtLarge.jpg",
+  "canciones": [
+    {
+      "titulo": "Lo Estamos Pasando Muy Bien",
+      "duracion": "05:32",
+      "url": "https://archive.org/download/ni-por-la-razon/01-Lo%20Estamos%20Pasando%20Muy%20Bien.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "La Voz De Los 80",
+      "duracion": "04:08",
+      "url": "https://archive.org/download/ni-por-la-razon/02-La%20Voz%20De%20Los%2080.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Las Sierras Eléctricas",
+      "duracion": "04:22",
+      "url": "https://archive.org/download/ni-por-la-razon/03-Las%20Sierras%20Electricas.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Independencia Cultural (Vivo)",
+      "duracion": "04:41",
+      "url": "https://archive.org/download/ni-por-la-razon/04-Independencia%20Cultural%20%28Vivo%29.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Ustedes Dos",
+      "duracion": "02:32",
+      "url": "https://archive.org/download/ni-por-la-razon/05-Ustedes%20Dos.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Paramar",
+      "duracion": "03:45",
+      "url": "https://archive.org/download/ni-por-la-razon/06-Paramar.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "El Baile De Los Que Sobran",
+      "duracion": "05:43",
+      "url": "https://archive.org/download/ni-por-la-razon/07-El%20Baile%20De%20Los%20Que%20Sobran.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Quieren Dinero",
+      "duracion": "05:10",
+      "url": "https://archive.org/download/ni-por-la-razon/08-Quieren%20Dinero.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Zombie",
+      "duracion": "03:35",
+      "url": "https://archive.org/download/ni-por-la-razon/09-Zombie.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Tren Al Sur",
+      "duracion": "05:36",
+      "url": "https://archive.org/download/ni-por-la-razon/10-Tren%20Al%20Sur.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Aceite Humano",
+      "duracion": "02:44",
+      "url": "https://archive.org/download/ni-por-la-razon/11-Aceite%20Humano.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Mal De Parkinson",
+      "duracion": "01:58",
+      "url": "https://archive.org/download/ni-por-la-razon/12-Mal%20De%20Parkinson.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Policías Y Ladrones",
+      "duracion": "02:02",
+      "url": "https://archive.org/download/ni-por-la-razon/13-Policias%20Y%20Ladrones.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Generación De Mierda",
+      "duracion": "05:06",
+      "url": "https://archive.org/download/ni-por-la-razon/14-Generacion%20De%20Mierda.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Lo Estamos Pasando Muy Mal",
+      "duracion": "03:16",
+      "url": "https://archive.org/download/ni-por-la-razon/15-Lo%20Estamos%20Pasando%20Muy%20Mal.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Sexo",
+      "duracion": "04:33",
+      "url": "https://archive.org/download/ni-por-la-razon/16-Sexo.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Que No Destrocen Tu Vida",
+      "duracion": "04:15",
+      "url": "https://archive.org/download/ni-por-la-razon/17-Que%20No%20Destrocen%20Tu%20Vida.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Fotos Y Autógrafos",
+      "duracion": "03:42",
+      "url": "https://archive.org/download/ni-por-la-razon/18-Fotos%20Y%20Autografos.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "El Cobarde",
+      "duracion": "01:51",
+      "url": "https://archive.org/download/ni-por-la-razon/19-El%20Cobarde.mp3",
+      "letra": "",
+      "acordes": []
+    }
+  ]
 }
+
 
  
 
