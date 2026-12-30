@@ -940,7 +940,96 @@
       "acordes": []
     }
   ]
-}
+},
+      {
+      "id": "nirvana_nevermind_1991",
+      "artista": "Nirvana",
+      "album": "Nevermind",
+      "anio": "1991",
+      "categoria": "Anglo",
+      "caratula": "https://archive.org/download/never-minds/Nevermind%20%28portada%29.jpg",
+      "canciones": [
+        {
+          "titulo": "Smells Like Teen Spirit",
+          "url": "https://archive.org/download/never-minds/Smells%20Like%20Teen%20Spirit.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "In Bloom",
+          "url": "https://archive.org/download/never-minds/In%20Bloom.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Come As You Are",
+          "url": "https://archive.org/download/never-minds/Come%20As%20You%20Are.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Breed",
+          "url": "https://archive.org/download/never-minds/Breed.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Lithium",
+          "url": "https://archive.org/download/never-minds/Lithium.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Polly",
+          "url": "https://archive.org/download/never-minds/Polly.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Territorial Pissings",
+          "url": "https://archive.org/download/never-minds/Territorial%20Pissings.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Drain You",
+          "url": "https://archive.org/download/never-minds/Drain%20You.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Lounge Act",
+          "url": "https://archive.org/download/never-minds/Lounge%20Act.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Stay Away",
+          "url": "https://archive.org/download/never-minds/Stay%20Away.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "On a Plain",
+          "url": "https://archive.org/download/never-minds/On%20A%20Plain.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Something in the Way",
+          "url": "https://archive.org/download/never-minds/Something%20In%20The%20Way.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Endless, Nameless",
+          "url": "https://archive.org/download/never-minds/Endless%2C%20Nameless.mp3",
+          "letra": "",
+          "acordes": []
+        }
+      ]
+    }
+
 
 
 
