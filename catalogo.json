@@ -1282,78 +1282,97 @@
           "url": "https://archive.org/download/09-adhesive_202612/12%20-%20Seven%20Caged%20Tigers.mp3",
           "letra": "",
           "acordes": []
-        }
-      ]
-    },
-  {
+         }
+        ]
+       },
+       {
+  "id": "enanitos_verdes_1986",
+  "artista": "Los Enanitos Verdes",
   "album": "Contrarreloj",
-  "artista": "Enanitos Verdes",
-  "anio": 1986,
-  "portada": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/__ia_thumb.jpg",
+  "anio": "1986",
+  "genero": "Latino",
+  "descripcion": "Segundo álbum de estudio de la banda argentina Los Enanitos Verdes, publicado en 1986 y producido por Andrés Calamaro. Incluye clásicos fundamentales del rock en español como 'La muralla verde' y 'Tus viejas cartas'.",
+  "caratula": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/ab67616d0000b273c3d72bdf184c8ca79d8a1d0b.jpg",
   "canciones": [
     {
-      "numero": 1,
-      "titulo": "La Muralla Verde",
+      "titulo": "La muralla verde",
+      "duracion": "02:41",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/01.%20La%20Muralla%20Verde.mp3",
-      "acordes": []
+      "letra": "",
+      "acordes": [
+        { "tiempoMs": 0, "nombre": "F", "trastes": "133211" },
+        { "tiempoMs": 4000, "nombre": "C", "trastes": "x32010" },
+        { "tiempoMs": 8000, "nombre": "Dm", "trastes": "xx0231" },
+        { "tiempoMs": 12000, "nombre": "Bb", "trastes": "x13331" }
+      ]
     },
     {
-      "numero": 2,
-      "titulo": "Conciencia Contra Reloj",
+      "titulo": "Conciencia contra reloj",
+      "duracion": "02:59",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/02.%20Conciencia%20Contra%20Reloj.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 3,
-      "titulo": "Cada Vez Que Digo Adiós",
+      "titulo": "Cada vez que digo adiós",
+      "duracion": "03:52",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/03.%20Cada%20Vez%20Que%20Digo%20Adios.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 4,
-      "titulo": "Tus Viejas Cartas",
+      "titulo": "Tus viejas cartas",
+      "duracion": "03:30",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/04.%20Tus%20Viejas%20Cartas.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 5,
-      "titulo": "La Luz Del Río",
+      "titulo": "La luz del río",
+      "duracion": "03:33",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/05.%20La%20Luz%20Del%20R%C3%ADo.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 6,
-      "titulo": "Simulacro De Tensión",
+      "titulo": "Simulacro de tensión",
+      "duracion": "02:30",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/06.%20Simulacro%20De%20Tensi%C3%B3n.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 7,
-      "titulo": "Solo Dame Otra Oportunidad",
+      "titulo": "Solo dame otra oportunidad",
+      "duracion": "04:30",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/07.%20Solo%20Dame%20Otra%20Oportunidad.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 8,
-      "titulo": "Luchas De Poder",
+      "titulo": "Luchas de poder",
+      "duracion": "03:05",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/08.%20Luchas%20De%20Poder.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 9,
-      "titulo": "Es Una Máquina",
+      "titulo": "Es una máquina",
+      "duracion": "03:35",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/09.%20Es%20Una%20Maquina.mp3",
+      "letra": "",
       "acordes": []
     },
     {
-      "numero": 10,
-      "titulo": "Algo Terminó Mal",
+      "titulo": "Algo terminó mal",
+      "duracion": "04:08",
       "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/10.%20Algo%20Termino%20Mal.mp3",
+      "letra": "",
       "acordes": []
     }
   ]
 }
 
+ 
 
 
 
