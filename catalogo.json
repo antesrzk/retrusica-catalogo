@@ -1186,7 +1186,90 @@
           "acordes": []
         }
       ]
+    },
+      {
+      "id": "stone_temple_pilots_tiny_music_1996",
+      "artista": "Stone Temple Pilots",
+      "album": "Tiny Music... Songs from the Vatican Gift Shop",
+      "anio": "1996",
+      "categoria": "Anglo",
+      "caratula": "https://archive.org/download/09-adhesive_202612/Tiny%20Music.jpg",
+      "canciones": [
+        {
+          "titulo": "Press Play",
+          "url": "https://archive.org/download/09-adhesive_202612/01%20-%20Press%20Play.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Pop's Love Suicide",
+          "url": "https://archive.org/download/09-adhesive_202612/02%20-%20Pop%27s%20Love%20Suicide.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Tumble in the Rough",
+          "url": "https://archive.org/download/09-adhesive_202612/03%20-%20Tumble%20In%20The%20Rough.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Big Bang Baby",
+          "url": "https://archive.org/download/09-adhesive_202612/04%20-%20Big%20Bang%20Baby.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Lady Picture Show",
+          "url": "https://archive.org/download/09-adhesive_202612/05%20-%20Lady%20Picture%20Show.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "And So I Know",
+          "url": "https://archive.org/download/09-adhesive_202612/06%20-%20And%20So%20I%20Know.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Trippin' on a Hole in a Paper Heart",
+          "url": "https://archive.org/download/09-adhesive_202612/07%20-%20Trippin%27%20On%20A%20Hole%20In%20A%20Paper%20Heart.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Art School Girl",
+          "url": "https://archive.org/download/09-adhesive_202612/08%20-%20Art%20Shool%20Girl.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Adhesive",
+          "url": "https://archive.org/download/09-adhesive_202612/09%20-%20Adhesive.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Ride the Cliché",
+          "url": "https://archive.org/download/09-adhesive_202612/10%20-%20Ride%20The%20Clich%C3%A9.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Daisy",
+          "url": "https://archive.org/download/09-adhesive_202612/11%20-%20Daisy.mp3",
+          "letra": "",
+          "acordes": []
+        },
+        {
+          "titulo": "Seven Caged Tigers",
+          "url": "https://archive.org/download/09-adhesive_202612/12%20-%20Seven%20Caged%20Tigers.mp3",
+          "letra": "",
+          "acordes": []
+        }
+      ]
     }
+
 
 
 
