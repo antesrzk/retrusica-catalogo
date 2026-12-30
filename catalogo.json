@@ -1268,7 +1268,76 @@
           "acordes": []
         }
       ]
+    },
+  {
+  "album": "Contrarreloj",
+  "artista": "Enanitos Verdes",
+  "anio": 1986,
+  "portada": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/__ia_thumb.jpg",
+  "canciones": [
+    {
+      "numero": 1,
+      "titulo": "La Muralla Verde",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/01.%20La%20Muralla%20Verde.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 2,
+      "titulo": "Conciencia Contra Reloj",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/02.%20Conciencia%20Contra%20Reloj.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 3,
+      "titulo": "Cada Vez Que Digo Adiós",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/03.%20Cada%20Vez%20Que%20Digo%20Adios.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 4,
+      "titulo": "Tus Viejas Cartas",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/04.%20Tus%20Viejas%20Cartas.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 5,
+      "titulo": "La Luz Del Río",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/05.%20La%20Luz%20Del%20R%C3%ADo.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 6,
+      "titulo": "Simulacro De Tensión",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/06.%20Simulacro%20De%20Tensi%C3%B3n.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 7,
+      "titulo": "Solo Dame Otra Oportunidad",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/07.%20Solo%20Dame%20Otra%20Oportunidad.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 8,
+      "titulo": "Luchas De Poder",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/08.%20Luchas%20De%20Poder.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 9,
+      "titulo": "Es Una Máquina",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/09.%20Es%20Una%20Maquina.mp3",
+      "acordes": []
+    },
+    {
+      "numero": 10,
+      "titulo": "Algo Terminó Mal",
+      "url": "https://archive.org/download/07.-solo-dame-otra-oportunidad_202612/10.%20Algo%20Termino%20Mal.mp3",
+      "acordes": []
     }
+  ]
+}
+
 
 
 
