@@ -856,6 +856,7 @@
     ]
   },
   {
+  {
   "id": "charly-garcia-piano-bar",
   "artista": "Charly García",
   "album": "Piano Bar",
@@ -865,9 +866,10 @@
   "canciones": [
     {
       "titulo": "Demoliendo Hoteles",
+      "duracion": "02:15",
       "url": "https://archive.org/download/10-total-interferencia/01%20-%20Demoliendo%20Hoteles.mp3",
       "letra": "",
-            "acordes": [
+      "acordes": [
         { "tiempoMs": 0, "nombre": "Dm", "trastes": "xx0231" },
         { "tiempoMs": 14500, "nombre": "F", "trastes": "133211" },
         { "tiempoMs": 18200, "nombre": "Bb", "trastes": "x13331" },
@@ -877,70 +879,83 @@
         { "tiempoMs": 27700, "nombre": "Bb/C", "trastes": "x3x331" },
         { "tiempoMs": 29500, "nombre": "F", "trastes": "133211" }
       ]
-
     },
     {
       "titulo": "Promesas Sobre El Bidet",
+      "duracion": "02:44",
       "url": "https://archive.org/download/10-total-interferencia/02%20-%20Promesas%20Sobre%20El%20Bidet.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Raros Peinados Nuevos",
+      "duracion": "03:34",
       "url": "https://archive.org/download/10-total-interferencia/03%20-%20Raros%20Peinados%20Nuevos.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Piano Bar",
+      "duracion": "04:55",
       "url": "https://archive.org/download/10-total-interferencia/04%20-%20Piano%20Bar.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "No Te Animás A Despegar",
+      "duracion": "04:05",
       "url": "https://archive.org/download/10-total-interferencia/05%20-%20No%20Te%20Anim%C3%A1s%20A%20Despegar.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "No Se Va A Llamar Mi Amor",
+      "duracion": "",
       "url": "https://archive.org/download/10-total-interferencia/06%20-%20No%20Se%20Va%20A%20Llamar%20Mi%20Amor.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Tuve Tu Amor",
+      "duracion": "03:30",
       "url": "https://archive.org/download/10-total-interferencia/07%20-%20Tuve%20Tu%20Amor.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Rap Del Exilio",
-      "url": "https://archive.org/download/10-total-interferencia/08%20-%20Rap%20Del%20Exilio.mp3g",
+      "duracion": "",
+      "url": "https://archive.org",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Cerca De La Revolución",
+      "duracion": "04:40",
       "url": "https://archive.org/download/10-total-interferencia/09%20-%20Cerca%20De%20La%20Revoluci%C3%B3n.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Interferencia total",
+      "duracion": "",
       "url": "https://archive.org/download/10-total-interferencia/10%20-%20Total%20Interferencia.mp3",
       "letra": "",
       "acordes": []
     },
     {
       "titulo": "Canción Para Mi Muerte",
+      "duracion": "",
       "url": "https://archive.org/download/10-total-interferencia/11%20-%20Canci%C3%B3n%20Para%20Mi%20Muerte.mp3",
       "letra": "",
       "acordes": []
-    }
-  ]
-},
+    
+  
+
+
+      }
+      ]
+      },
       {
       "id": "nirvana_nevermind_1991",
       "artista": "Nirvana",
