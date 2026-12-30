@@ -854,7 +854,84 @@
         "letra": "Letra por agregar..."
       }
     ]
-  }
+  },
+  {
+  "id": "charly-garcia-piano-bar",
+  "artista": "Charly García",
+  "album": "Piano Bar",
+  "anio": 1984,
+  "genero": "Latino",
+  "caratula": "https://archive.org/download/10-total-interferencia/Frontal.jpg",
+  "canciones": [
+    {
+      "titulo": "Demoliendo Hoteles",
+      "url": "https://archive.org/download/10-total-interferencia/01%20-%20Demoliendo%20Hoteles.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Promesas Sobre El Bidet",
+      "url": "https://archive.org/download/10-total-interferencia/02%20-%20Promesas%20Sobre%20El%20Bidet.mp3g",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Raros Peinados Nuevos",
+      "url": "https://archive.org/download/10-total-interferencia/03%20-%20Raros%20Peinados%20Nuevos.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Piano Bar",
+      "url": "https://archive.org/download/10-total-interferencia/04%20-%20Piano%20Bar.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "No Te Animás A Despegar",
+      "url": "https://archive.org/download/10-total-interferencia/05%20-%20No%20Te%20Anim%C3%A1s%20A%20Despegar.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "No Se Va A Llamar Mi Amor",
+      "url": "https://archive.org/download/10-total-interferencia/06%20-%20No%20Se%20Va%20A%20Llamar%20Mi%20Amor.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Tuve Tu Amor",
+      "url": "https://archive.org/download/10-total-interferencia/07%20-%20Tuve%20Tu%20Amor.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Rap Del Exilio",
+      "url": "https://archive.org/download/10-total-interferencia/08%20-%20Rap%20Del%20Exilio.mp3g",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Cerca De La Revolución",
+      "url": "https://archive.org/download/10-total-interferencia/09%20-%20Cerca%20De%20La%20Revoluci%C3%B3n.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Interferencia total",
+      "url": "https://archive.org/download/10-total-interferencia/10%20-%20Total%20Interferencia.mp3",
+      "letra": "",
+      "acordes": []
+    },
+    {
+      "titulo": "Canción Para Mi Muerte",
+      "url": "https://archive.org/download/10-total-interferencia/11%20-%20Canci%C3%B3n%20Para%20Mi%20Muerte.mp3",
+      "letra": "",
+      "acordes": []
+    }
+  ]
+}
+
 
 
 
