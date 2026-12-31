@@ -1692,7 +1692,349 @@
       "acordes": []
     }
   ]
-}
+},
+      {
+    "id": "queen_2000",
+    "artista": "Queen",
+    "album": "The Platinum Collection: Greatest Hits I, II & III",
+    "anio": "2000",
+    "genero": "Rock",
+    "descripcion": "Caja recopilatoria de la banda británica Queen lanzada en 2000 con sus grandes éxitos entre 1973 y 1999.",
+    "caratula": "https://archive.org/download/the-platinum-collection/71lfIy0%2Bu1L._SL1094_.jpg",
+    "canciones": [
+      {
+        "titulo": "Bohemian Rhapsody",
+        "duracion": "05:55",
+        "url": "https://archive.org/download/the-platinum-collection/01.%20Bohemian%20Rhapsody.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Another One Bites The Dust",
+        "duracion": "03:35",
+        "url": "https://archive.org/download/the-platinum-collection/02.%20Another%20One%20Bites%20The%20Dust.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Killer Queen",
+        "duracion": "03:01",
+        "url": "https://archive.org/download/the-platinum-collection/03.%20Killer%20Queen.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Fat Bottomed Girls",
+        "duracion": "03:22",
+        "url": "https://archive.org/download/the-platinum-collection/04.%20Fat%20Bottomed%20Girls.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Bicycle Race",
+        "duracion": "03:01",
+        "url": "https://archive.org/download/the-platinum-collection/05.%20Bicycle%20Race.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "You're My Best Friend",
+        "duracion": "02:50",
+        "url": "https://archive.org/download/the-platinum-collection/06.%20Youre%20My%20Best%20Friend.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Don't Stop Me Now",
+        "duracion": "03:29",
+        "url": "https://archive.org/download/the-platinum-collection/07.%20Dont%20Stop%20Me%20Now.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Save Me",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/the-platinum-collection/08.%20Save%20Me.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Crazy Little Thing Called Love",
+        "duracion": "02:43",
+        "url": "https://archive.org/download/the-platinum-collection/09.%20Crazy%20Little%20Thing%20Called%20Love.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Somebody To Love",
+        "duracion": "04:56",
+        "url": "https://archive.org/download/the-platinum-collection/10.%20Somebody%20To%20Love.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Now I'm Here",
+        "duracion": "04:15",
+        "url": "https://archive.org/download/the-platinum-collection/11.%20Now%20Im%20Here.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Good Old-Fashioned Lover Boy",
+        "duracion": "02:54",
+        "url": "https://archive.org/download/the-platinum-collection/12.%20Good%20Old-Fashioned%20Lover%20Boy.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Play The Game",
+        "duracion": "03:32",
+        "url": "https://archive.org/download/the-platinum-collection/13.%20Play%20The%20Game.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Flash",
+        "duracion": "02:48",
+        "url": "https://archive.org/download/the-platinum-collection/14.%20Flash.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Seven Seas Of Rhye",
+        "duracion": "02:48",
+        "url": "https://archive.org/download/the-platinum-collection/15.%20Seven%20Seas%20Of%20Rhye.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "We Will Rock You",
+        "duracion": "02:02",
+        "url": "https://archive.org/download/the-platinum-collection/16.%20We%20Will%20Rock%20You.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "We Are The Champions",
+        "duracion": "03:00",
+        "url": "https://archive.org/download/the-platinum-collection/17.%20We%20Are%20The%20Champions.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Teo Torriatte (Let Us Cling Together)",
+        "duracion": "05:06",
+        "url": "https://archive.org/download/the-platinum-collection/19.%20A%20Kind%20Of%20Magic.mp3",
+        "letra": ""
+      },
+      {
+            
+        "titulo": "A Kind Of Magic",
+        "duracion": "04:22",
+        "url": "https://archive.org/download/the-platinum-collection/19.%20A%20Kind%20Of%20Magic.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Under Pressure",
+        "duracion": "03:56",
+        "url": "https://archive.org/download/the-platinum-collection/20.%20Under%20Pressure.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Radio Ga Ga",
+        "duracion": "05:43",
+        "url": "https://archive.org/download/the-platinum-collection/21.%20Radio%20Ga%20Ga.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "I Want It All",
+        "duracion": "04:01",
+        "url": "https://archive.org/download/the-platinum-collection/22.%20I%20Want%20It%20All.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "I Want To Break Free",
+        "duracion": "04:18",
+        "url": "https://archive.org/download/the-platinum-collection/23.%20I%20Want%20To%20Break%20Free.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Innuendo",
+        "duracion": "06:27",
+        "url": "https://archive.org/download/the-platinum-collection/24.%20Innuendo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "It's A Hard Life",
+        "duracion": "04:09",
+        "url": "https://archive.org/download/the-platinum-collection/25.%20Its%20A%20Hard%20Life.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Breakthru",
+        "duracion": "04:09",
+        "url": "https://archive.org/download/the-platinum-collection/26.%20Breakthru.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Who Wants To Live Forever",
+        "duracion": "04:57",
+        "url": "https://archive.org",
+        "letra": ""
+      },
+      {
+        "titulo": "Headlong",
+        "duracion": "04:33",
+        "url": "https://archive.org/download/the-platinum-collection/28.%20Headlong.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "The Miracle",
+        "duracion": "04:54",
+        "url": "https://archive.org/download/the-platinum-collection/29.%20The%20Miracle.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "I'm Going Slightly Mad",
+        "duracion": "04:07",
+        "url": "https://archive.org/download/the-platinum-collection/30.%20Im%20Going%20Slightly%20Mad.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "The Invisible Man",
+        "duracion": "03:58",
+        "url": "https://archive.org/download/the-platinum-collection/31.%20The%20Invisible%20Man.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Hammer To Fall",
+        "duracion": "03:40",
+        "url": "https://archive.org/download/the-platinum-collection/32.%20Hammer%20To%20Fall.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Friends Will Be Friends",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/the-platinum-collection/33.%20Friends%20Will%20Be%20Friends.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "The Show Must Go On",
+        "duracion": "04:23",
+        "url": "https://archive.org/download/the-platinum-collection/34.%20The%20Show%20Must%20Go%20On.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "One Vision",
+        "duracion": "04:02",
+        "url": "https://archive.org/download/the-platinum-collection/35.%20One%20Vision.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "I Was Born To Love You",
+        "duracion": "04:50",
+        "url": "https://archive.org/download/the-platinum-collection/36.%20I%20Was%20Born%20To%20Love%20You%20%5BBonus%20track%5D.mp3",
+        "letra": ""
+      },
+            {
+        "titulo": "The Show Must Go On (Queen with Elton John)",
+        "duracion": "04:35",
+        "url": "https://archive.org/download/the-platinum-collection/37.%20The%20Show%20Must%20Go%20On%20%5BQueen%20with%20Elton%20John%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Under Pressure (Rah Mix) (Queen with David Bowie)",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/the-platinum-collection/38.%20Under%20Pressure%20%28Rah%20Mix%29%20%5BQueen%20with%20David%20Bowie%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Barcelona (Freddie Mercury with Montserrat Caballé)",
+        "duracion": "04:25",
+        "url": "https://archive.org/download/the-platinum-collection/39.%20Barcelona%20%5BFreddie%20Mercury%20with%20Montserrat%20Caballe%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Too Much Love Will Kill You",
+        "duracion": "04:18",
+        "url": "https://archive.org/download/the-platinum-collection/40.%20Too%20Much%20Love%20Will%20Kill%20You.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Somebody To Love (Queen with George Michael)",
+        "duracion": "05:07",
+        "url": "https://archive.org/download/the-platinum-collection/41.%20Somebody%20To%20Love%20%5BQueen%20with%20George%20Michael%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "These Are The Days Of Our Lives",
+        "duracion": "04:14",
+        "url": "https://archive.org/download/the-platinum-collection/42.%20These%20Are%20The%20Days%20Of%20Our%20Lives.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "You Don't Fool Me",
+        "duracion": "05:25",
+        "url": "https://archive.org/download/the-platinum-collection/42.%20You%20Dont%20Fool%20Me.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Heaven For Everyone",
+        "duracion": "04:37",
+        "url": "https://archive.org/download/the-platinum-collection/43.%20Heaven%20For%20Everyone.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Thank God It's Christmas",
+        "duracion": "04:19",
+        "url": "https://archive.org/download/the-platinum-collection/43.%20Thank%20God%20Its%20Christmas.mp3",
+        "letra": ""
+      },
+            {
+        "titulo": "Las Palabras De Amor (The Words Of Love)",
+        "duracion": "04:31",
+        "url": "https://archive.org/download/the-platinum-collection/44.%20Las%20Palabras%20De%20Amor%20%28The%20Words%20Of%20Love%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Driven By You (Brian May)",
+        "duracion": "04:11",
+        "url": "https://archive.org/download/the-platinum-collection/45.%20Driven%20By%20You%20%5BBrian%20May%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Living On My Own (Freddie Mercury)",
+        "duracion": "03:38",
+        "url": "https://archive.org/download/the-platinum-collection/46.%20Living%20On%20My%20Own%20%5BFreddie%20Mercury%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Let Me Live",
+        "duracion": "04:45",
+        "url": "https://archive.org/download/the-platinum-collection/47.%20Let%20Me%20Live.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "The Great Pretender (Freddie Mercury)",
+        "duracion": "03:26",
+        "url": "https://archive.org/download/the-platinum-collection/48.%20The%20Great%20Pretender%20%5BFreddie%20Mercury%5D.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Princes Of The Universe",
+        "duracion": "03:31",
+        "url": "https://archive.org/download/the-platinum-collection/49.%20Princes%20Of%20The%20Universe.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Another One Bites The Dust (Queen with Wyclef Jean)",
+        "duracion": "04:20",
+        "url": "https://archive.org/download/the-platinum-collection/50.%20Another%20One%20Bites%20The%20Dust%20%5BQueen%20with%20Wyclef%20Jean%5D%20-%20mono.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "No-One But You (Only The Good Die Young)",
+        "duracion": "04:13",
+        "url": "https://archive.org/download/the-platinum-collection/51.%20No-One%20But%20You%20%28Only%20The%20Good%20Die%20Young%29.mp3",
+        "letra": ""
+      }
+    ]
+  }
+
+
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
   ]
 
 
