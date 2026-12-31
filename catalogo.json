@@ -2022,7 +2022,110 @@
         "letra": ""
       }
     ]
+  },
+       {
+    "id": "pericos_1992",
+    "artista": "Los Pericos",
+    "album": "Big Yuyo",
+    "anio": "1992",
+    "genero": "Reggae",
+    "descripcion": "Cuarto álbum de estudio de la banda argentina Los Pericos, lanzado en 1992, que incluye clásicos del reggae en español como Me late y Waitin'.",
+    "caratula": "https://archive.org",
+    "canciones": [
+      {
+        "titulo": "Mi resistencia",
+        "duracion": "03:29",
+        "url": "https://archive.org/download/03-sano-y-salvo/01%20-%20MI%20RESISTENCIA.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Hacé lo que quieras",
+        "duracion": "02:13",
+        "url": "https://archive.org/download/03-sano-y-salvo/02%20-%20HACE%20LO%20QUE%20QUIERAS.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Sano y salvo",
+        "duracion": "03:58",
+        "url": "https://archive.org/download/03-sano-y-salvo/03%20-%20SANO%20Y%20SALVO.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Jamaica Blood",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/03-sano-y-salvo/04%20-%20JAMAICA%20BLOOD.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Eso es real",
+        "duracion": "04:19",
+        "url": "https://archive.org/download/03-sano-y-salvo/05%20-%20ESO%20ES%20REAL.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Me late",
+        "duracion": "03:30",
+        "url": "https://archive.org/download/03-sano-y-salvo/06%20-%20ME%20LATE.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Big Yuyo",
+        "duracion": "03:40",
+        "url": "https://archive.org/download/03-sano-y-salvo/07%20-%20BIG%20YUYO.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Bajo el mismo cielo",
+        "duracion": "04:22",
+        "url": "https://archive.org/download/03-sano-y-salvo/08%20-%20BAJO%20EL%20MISMO%20CIELO.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Eu vi chegar",
+        "duracion": "04:42",
+        "url": "https://archive.org/download/03-sano-y-salvo/09%20-%20EU%20VI%20CHEGAR.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Voy caminando lento",
+        "duracion": "02:41",
+        "url": "https://archive.org/download/03-sano-y-salvo/10%20-%20VOY%20CAMINANDO%20LENTO.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Waitin'",
+        "duracion": "02:48",
+        "url": "https://archive.org/download/03-sano-y-salvo/11%20-%20WAITIN.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Harlem Shuffle",
+        "duracion": "04:24",
+        "url": "https://archive.org/download/03-sano-y-salvo/12%20-%20HARLEM%20SHUFFLE.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Desorden",
+        "duracion": "03:20",
+        "url": "https://archive.org/download/03-sano-y-salvo/13%20-%20DESORDEN.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Micro de colores",
+        "duracion": "06:49",
+        "url": "https://archive.org/download/03-sano-y-salvo/14%20-%20MICRO%20DE%20COLORES.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Mi tiempo",
+        "duracion": "03:30",
+        "url": "https://archive.org/download/03-sano-y-salvo/15%20-%20MI%20TIEMPO.mp3",
+        "letra": ""
+      }
+    ]
   }
+
+
 
 
 
