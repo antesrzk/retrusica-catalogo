@@ -2224,7 +2224,115 @@
         "letra": ""
       }
     ]
+  },
+      {
+    "id": "lasociedad_1998",
+    "artista": "La Sociedad",
+    "album": "Sus Grandes Éxitos",
+    "anio": "1998",
+    "genero": "Pop",
+    "descripcion": "Álbum recopilatorio del dúo chileno La Sociedad lanzado en 1998, que reúne sus mayores éxitos románticos y pop de la década de los noventa.",
+    "caratula": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/0.jpg",
+    "canciones": [
+      {
+        "titulo": "Nada Quedará",
+        "duracion": "04:31",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/01%20-%20La%20Sociedad%20-%20Nada%20Quedara%CC%81.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Miénteme Amor",
+        "duracion": "03:20",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/02%20-%20La%20Sociedad%20-%20Mie%CC%81nteme%20Amor.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Un Amor No Termina Así",
+        "duracion": "03:54",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/03%20-%20La%20Sociedad%20-%20Un%20Amor%20No%20Termina%20Asi%CC%81.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "El Club Del Cha-Cha-Cha",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/04%20-%20La%20Sociedad%20-%20El%20Club%20Del%20Cha-Cha-Cha.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "La Vida",
+        "duracion": "03:02",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/05%20-%20La%20Sociedad%20-%20La%20Vida.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "De Pena",
+        "duracion": "02:51",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/06%20-%20La%20Sociedad%20-%20De%20Pena.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Qué Fue De Ti",
+        "duracion": "03:26",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/07%20-%20La%20Sociedad%20-%20Que%CC%81%20Fue%20De%20Ti.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Sabor De Medianoche",
+        "duracion": "03:56",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/08%20-%20La%20Sociedad%20-%20Sabor%20De%20Medianoche.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Quizás",
+        "duracion": "03:22",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/09%20-%20La%20Sociedad%20-%20Quiza%CC%81s.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Y Verás",
+        "duracion": "03:07",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/10%20-%20La%20Sociedad%20-%20Y%20Vera%CC%81s.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Yo Te Quiero",
+        "duracion": "03:45",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/11%20-%20La%20Sociedad%20-%20Yo%20Te%20Quiero.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Surrealismo",
+        "duracion": "02:56",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/12%20-%20La%20Sociedad%20-%20Surrealismo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Ve Y Dile",
+        "duracion": "02:41",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/13%20-%20La%20Sociedad%20-%20Ve%20Y%20Dile.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Solo Tú",
+        "duracion": "03:29",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/14%20-%20La%20Sociedad%20-%20Solo%20Tu%CC%81.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Por Ti",
+        "duracion": "03:24",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/15%20-%20La%20Sociedad%20-%20Por%20Ti.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Esas Mujeres",
+        "duracion": "03:56",
+        "url": "https://archive.org/download/la-sociedad-sus-grandes-exitos-1998-flac/16%20-%20La%20Sociedad%20-%20Esas%20Mujeres.mp3",
+        "letra": ""
+      }
+    ]
   }
+
 
 
 
