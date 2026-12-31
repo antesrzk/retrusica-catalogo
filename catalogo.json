@@ -2907,7 +2907,212 @@
         "letra": ""
       }
     ]
+  },
+      {
+    "id": "attaque77_1989",
+    "artista": "Attaque 77",
+    "album": "Dulce Navidad",
+    "anio": "1989",
+    "genero": "Punk Rock",
+    "descripcion": "Álbum debut de la banda argentina de punk rock Attaque 77, lanzado en 1989, con clásicos como Hay una bomba en el colegio y Sola en la cancha.",
+    "caratula": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/Front_thumb.jpg",
+    "canciones": [
+      {
+        "titulo": "Hay Una Bomba En El Colegio",
+        "duracion": "02:13",
+        "url": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/01.Hay%20Una%20Bomba%20En%20El%20Colegio.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Me Volviste A Engañar",
+        "duracion": "02:14",
+        "url": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/02.Me%20Volviste%20A%20Enganar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Gil",
+        "duracion": "02:34",
+        "url": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/03.Gil.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Papá Llegó Borracho (Navidad)",
+        "duracion": "02:29",
+        "url": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/04.Pap%D0%B0%20Ilego%20Borracho%20%28Navidad%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Caminando Por El Microcentro (Edda)",
+        "duracion": "02:44",
+        "url": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/05.Caminando%20Por%20El%20Microcentro%20%28Edda%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Sola En La Cancha (Pasión De Multitudes)",
+        "duracion": "03:34",
+        "url": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/06.Sola%20En%20La%20Cancha%20%28Pasi%D0%B2n%20De%20Multitudes%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "https://archive.org/download/06.-sola-en-la-cancha-pasin-de-multitudes/07.No%20Te%20Quiero%20Mas.mp3",
+        "duracion": "03:17",
+        "url": "https://archive.org",
+        "letra": ""
+      }
+    ]
+  },
+      {
+    "id": "attaque77_1990",
+    "artista": "Attaque 77",
+    "album": "El cielo puede esperar",
+    "anio": "1990",
+    "genero": "Punk Rock",
+    "descripcion": "Segundo álbum de estudio de la banda argentina de punk rock Attaque 77, lanzado en 1990, que incluye su mayor éxito Hacelo por mí junto a Espadas y serpientes.",
+    "caratula": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/__ia_thumb.jpg",
+    "canciones": [
+      {
+        "titulo": "El cielo puede esperar",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/01%20-%20El%20cielo%20puede%20esperar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Más de un millón",
+        "duracion": "02:02",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/02%20-%20M%C3%A1s%20de%20un%20mill%C3%B3n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Tiempo para estar",
+        "duracion": "02:23",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/03%20-%20Tiempo%20para%20estar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Sólo por placer",
+        "duracion": "02:32",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/04%20-%20S%C3%B3lo%20por%20placer.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Vuelve a casa",
+        "duracion": "02:32",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/05%20-%20Vuelve%20a%20casa.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Espadas y serpientes",
+        "duracion": "03:32",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/06%20-%20Espadas%20y%20serpientes.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Un momento de meditación",
+        "duracion": "01:36",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/07%20-%20Un%20momento%20de%20meditaci%C3%B3n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Hacelo por mí",
+        "duracion": "02:58",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/08%20-%20Hacelo%20por%20m%C3%AD.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "No te pudiste aguantar",
+        "duracion": "02:49",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/09%20-%20No%20te%20pudiste%20aguantar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Donde las águilas se atreven",
+        "duracion": "03:16",
+        "url": "https://archive.org/download/attaque-77-el-cielo-puede-esperar-1990/10%20-%20Donde%20las%20%C3%A1guilas%20se%20atreven.mp3",
+        "letra": ""
+      }
+    ]
+  },
+      {
+    "id": "attaque77_1992",
+    "artista": "Attaque 77",
+    "album": "Ángeles caídos",
+    "anio": "1992",
+    "genero": "Punk Rock",
+    "descripcion": "Tercer álbum de estudio de la banda argentina de punk rock Attaque 77, lanzado en 1992, que incluye canciones como Cuanta cerveza, Chicos y perros y Por qué te vas.",
+    "caratula": "https://archive.org/download/attaque-77-angeles-caidos-1992/__ia_thumb.jpg",
+    "canciones": [
+      {
+        "titulo": "Ángeles caídos",
+        "duracion": "02:36",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/01%20-%20%C3%81ngeles%20ca%C3%ADdos.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Cuanta cerveza",
+        "duracion": "02:51",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/02%20-%20Cuanta%20cerveza.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Justicia",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/03%20-%20Justicia.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Lo que quieras",
+        "duracion": "03:32",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/04%20-%20Lo%20que%20quieras.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Cuál es el precio",
+        "duracion": "03:54",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/05%20-%20Cu%C3%A1l%20es%20el%20precio.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Dales libertad",
+        "duracion": "02:18",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/06%20-%20Dales%20libertad.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Muy sucio para vos",
+        "duracion": "02:16",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/07%20-%20Muy%20sucio%20para%20vos.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Chicos y perros",
+        "duracion": "03:35",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/08%20-%20Chicos%20y%20perros.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Por qué te vas",
+        "duracion": "02:51",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/09%20-%20Por%20qu%C3%A9%20te%20vas.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "América",
+        "duracion": "03:54",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/10%20-%20Am%C3%A9rica.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Como billy the kid",
+        "duracion": "03:11",
+        "url": "https://archive.org/download/attaque-77-angeles-caidos-1992/11%20-%20Como%20billy%20the%20kid.mp3",
+        "letra": ""
+      }
+    ]
   }
+
+
+    
+
 
 
 
