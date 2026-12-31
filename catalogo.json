@@ -2331,7 +2331,91 @@
         "letra": ""
       }
     ]
+  },
+      {
+    "id": "viejaslocas_2002",
+    "artista": "Viejas Locas",
+    "album": "Oro",
+    "anio": "2002",
+    "genero": "Rock",
+    "descripcion": "Álbum recopilatorio de la banda argentina de rock stone Viejas Locas, que reúne sus mayores éxitos de estudio como Intoxicado, Homero y Me gustas mucho.",
+    "caratula": "https://archive.org/download/viejas-locas-oro/__ia_thumb.jpg",
+    "canciones": [
+      {
+        "titulo": "Intoxicado",
+        "duracion": "03:45",
+        "url": "https://archive.org/download/viejas-locas-oro/01%20-%20Intoxicado.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Homero",
+        "duracion": "04:24",
+        "url": "https://archive.org/download/viejas-locas-oro/02%20-%20Homero.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Me Gustas Mucho",
+        "duracion": "03:20",
+        "url": "https://archive.org/download/viejas-locas-oro/03%20-%20Me%20Gustas%20Mucho.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Difícil De Entender",
+        "duracion": "02:58",
+        "url": "https://archive.org/download/viejas-locas-oro/04%20-%20Dif%C3%ADcil%20De%20Entender.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Nena, Me Gustas Así",
+        "duracion": "03:44",
+        "url": "https://archive.org/download/viejas-locas-oro/05%20-%20Nena%2C%20Me%20Gustas%20As%C3%AD.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Eva",
+        "duracion": "05:18",
+        "url": "https://archive.org/download/viejas-locas-oro/06%20-%20Eva.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Perra",
+        "duracion": "04:13",
+        "url": "https://archive.org/download/viejas-locas-oro/07%20-%20Perra.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Todo Sigue Igual",
+        "duracion": "03:36",
+        "url": "https://archive.org/download/viejas-locas-oro/08%20-%20Todo%20Sigue%20Igual.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Adrenalina",
+        "duracion": "03:38",
+        "url": "https://archive.org/download/viejas-locas-oro/09%20-%20Adrenalina.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Legalícenla",
+        "duracion": "05:37",
+        "url": "https://archive.org/download/viejas-locas-oro/10%20-%20Legal%C3%ADcenla.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "La Simpática Demonia",
+        "duracion": "03:54",
+        "url": "https://archive.org/download/viejas-locas-oro/11%20-%20La%20Simp%C3%A1tica%20Demonia.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Lo Artesanal",
+        "duracion": "05:27",
+        "url": "https://archive.org/download/viejas-locas-oro/12%20-%20Lo%20Artesanal.mp3",
+        "letra": ""
+      }
+    ]
   }
+
 
 
 
