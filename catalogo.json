@@ -2782,7 +2782,133 @@
         "letra": ""
       }
     ]
+  },
+      {
+    "id": "attaque77_1988",
+    "artista": "Attaque 77",
+    "album": "Yo te amo",
+    "anio": "1988",
+    "genero": "Punk Rock",
+    "descripcion": "Compilado de demos y grabaciones tempranas de la banda argentina de punk rock Attaque 77 registradas en 1988, incluyendo versiones originales de Muy sucio para vos y Yo te amo.",
+    "caratula": "https://archive.org/download/attaque-77-yo-te-amo-1988/Attaque-77-Yo-Te-Amo.png",
+    "canciones": [
+      {
+        "titulo": "Muy sucio para vos (Versión 1)",
+        "duracion": "02:02",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/01%20-%20Muy%20sucio%20para%20vos%20%28Versi%C3%B3n%201%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Muy sucio para vos (Versión 2)",
+        "duracion": "02:03",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/02%20-%20Muy%20sucio%20para%20vos%20%28Versi%C3%B3n%202%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Ella estaba muerta",
+        "duracion": "02:35",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/03%20-%20Ella%20estaba%20muerta.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "B.A.D.",
+        "duracion": "02:18",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/04%20-%20B.A.D..mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Filo",
+        "duracion": "04:20",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/05%20-%20Filo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Nunca más",
+        "duracion": "03:15",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/06%20-%20Nunca%20m%C3%A1s.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Yo te amo",
+        "duracion": "02:10",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/07%20-%20Yo%20te%20amo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Mi desesperación",
+        "duracion": "03:14",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/08%20-%20Mi%20desesperaci%C3%B3n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Ya sé",
+        "duracion": "02:08",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/09%20-%20Ya%20s%C3%A9.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Edda",
+        "duracion": "02:55",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/10%20-%20Edda.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "No te quiero más",
+        "duracion": "03:22",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/11%20-%20No%20te%20quiero%20m%C3%A1s.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Gil",
+        "duracion": "02:24",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/12%20-%20Gil.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Delincuente",
+        "duracion": "02:18",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/13%20-%20Delincuente.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Armas blancas (Versión 1)",
+        "duracion": "01:38",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/14%20-%20Armas%20blancas%20%28Versi%C3%B3n%201%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Armas blancas (Versión 2)",
+        "duracion": "01:39",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/15%20-%20Armas%20blancas%20%28Versi%C3%B3n%202%29.mp3g",
+        "letra": ""
+      },
+      {
+        "titulo": "Inner london violence",
+        "duracion": "03:20",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/16%20-%20Inner%20london%20violence.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Boca",
+        "duracion": "04:18",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/17%20-%20Boca.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "El recuerdo",
+        "duracion": "02:42",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/18%20-%20El%20recuerdo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Harto",
+        "duracion": "01:38",
+        "url": "https://archive.org/download/attaque-77-yo-te-amo-1988/19%20-%20Harto.mp3",
+        "letra": ""
+      }
+    ]
   }
+
 
 
 
