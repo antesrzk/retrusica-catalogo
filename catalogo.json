@@ -2123,7 +2123,109 @@
         "letra": ""
       }
     ]
+  },
+      {
+    "id": "pericos_1994",
+    "artista": "Los Pericos",
+    "album": "Pampas Reggae",
+    "anio": "1994",
+    "genero": "Reggae",
+    "descripcion": "Quinto álbum de estudio de la banda argentina Los Pericos, lanzado en 1994, con clásicos como Párate y mira y Mucha experiencia.",
+    "caratula": "https://archive.org",
+    "canciones": [
+      {
+        "titulo": "Mucha Experiencia",
+        "duracion": "03:45",
+        "url": "https://archive.org/download/02-parate-y-mira/01%20-%20Mucha%20Experiencia.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Párate Y Mira",
+        "duracion": "04:10",
+        "url": "https://archive.org/download/02-parate-y-mira/02%20-%20P%C3%A1rate%20Y%20Mira.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Cabeza De Policía",
+        "duracion": "03:35",
+        "url": "https://archive.org/download/02-parate-y-mira/03%20-%20Cabeza%20De%20Polic%C3%ADa.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "La Ciénaga Blvd.",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/02-parate-y-mira/04%20-%20La%20Ci%C3%A9naga%20Blvd..mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Más Cerca Del Cielo",
+        "duracion": "04:22",
+        "url": "https://archive.org/download/02-parate-y-mira/05%20-%20M%C3%A1s%20Cerca%20Del%20Cielo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Armoniquita",
+        "duracion": "03:54",
+        "url": "https://archive.org/download/02-parate-y-mira/06%20-%20Armoniquita.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Runaway",
+        "duracion": "03:38",
+        "url": "https://archive.org/download/02-parate-y-mira/07%20-%20Runaway.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Para Adelante",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/02-parate-y-mira/08%20-%20Para%20Adelante.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Su Galán",
+        "duracion": "03:40",
+        "url": "https://archive.org/download/02-parate-y-mira/09%20-%20Su%20Gal%C3%A1n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Agradezco Que Respiro",
+        "duracion": "04:15",
+        "url": "https://archive.org/download/02-parate-y-mira/10%20-%20Agradezco%20Que%20Respiro.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Home Sweet Home",
+        "duracion": "03:55",
+        "url": "https://archive.org/download/02-parate-y-mira/11%20-%20Home%20Sweet%20Home.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "No Estás Solo",
+        "duracion": "03:10",
+        "url": "https://archive.org/download/02-parate-y-mira/12%20-%20No%20Est%C3%A1s%20Solo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Torito",
+        "duracion": "03:32",
+        "url": "https://archive.org/download/02-parate-y-mira/13%20-%20Torito.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Dos Pintores",
+        "duracion": "03:58",
+        "url": "https://archive.org/download/02-parate-y-mira/14%20-%20Dos%20Pintores.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Párate Y Mira-Hollywood Mix",
+        "duracion": "07:15",
+        "url": "https://archive.org/download/02-parate-y-mira/15%20-%20P%C3%A1rate%20Y%20Mira-Hollywood%20Mix.mp3",
+        "letra": ""
+      }
+    ]
   }
+
 
 
 
