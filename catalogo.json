@@ -2414,7 +2414,379 @@
         "letra": ""
       }
     ]
+  },
+      {
+    "id": "intoxicados_2001",
+    "artista": "Intoxicados",
+    "album": "Buen Día",
+    "anio": "2001",
+    "genero": "Rock",
+    "descripcion": "Álbum debut de la banda argentina Intoxicados, liderada por Pity Álvarez tras la separación de Viejas Locas, lanzado en 2001 con éxitos como Quieren rock y Se fue al cielo.",
+    "caratula": "https://archive.org/download/intoxicados-buen-dia/cover.jpg",
+    "canciones": [
+      {
+        "titulo": "Mi Inteligencia Intrapersonal",
+        "duracion": "04:41",
+        "url": "https://archive.org/download/intoxicados-buen-dia/01%20-%20Mi%20Inteligencia%20Intrapersonal.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Canta",
+        "duracion": "04:10",
+        "url": "https://archive.org/download/intoxicados-buen-dia/02%20-%20Canta.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Raptado",
+        "duracion": "04:44",
+        "url": "https://archive.org/download/intoxicados-buen-dia/03%20-%20Raptado.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Se Fue Al Cielo",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/intoxicados-buen-dia/04%20-%20Se%20Fue%20Al%20Cielo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Quieren Rock (Album Version)",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/intoxicados-buen-dia/05%20-%20Quieren%20Rock%20%28Album%20Version%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Viviendo Con Él",
+        "duracion": "05:27",
+        "url": "https://archive.org/download/intoxicados-buen-dia/06%20-%20Viviendo%20Con%20%C3%89l.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Yo No Fui",
+        "duracion": "03:21",
+        "url": "https://archive.org/download/intoxicados-buen-dia/07%20-%20Yo%20No%20Fui.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Un Gran Camping",
+        "duracion": "03:58",
+        "url": "https://archive.org/download/intoxicados-buen-dia/08%20-%20Un%20Gran%20Camping.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Religión",
+        "duracion": "04:04",
+        "url": "https://archive.org/download/intoxicados-buen-dia/09%20-%20Religi%C3%B3n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "La Hija Del Diablo",
+        "duracion": "06:04",
+        "url": "https://archive.org/download/intoxicados-buen-dia/10%20-%20La%20Hija%20Del%20Diablo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Como Ganado",
+        "duracion": "07:03",
+        "url": "https://archive.org/download/intoxicados-buen-dia/11%20-%20Como%20Ganado.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "El Rey",
+        "duracion": "10:39",
+        "url": "https://archive.org/download/intoxicados-buen-dia/12%20-%20El%20Rey.mp3",
+        "letra": ""
+      }
+    ]
+  },
+      {
+    "id": "intoxicados_2003",
+    "artista": "Intoxicados",
+    "album": "No Es Solo Rock and Roll",
+    "anio": "2003",
+    "genero": "Rock",
+    "descripcion": "Segundo álbum de estudio de la banda argentina Intoxicados, lanzado en 2003, que incluye clásicos como Está saliendo el sol, Volver a casa y Una vela.",
+    "caratula": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/cover.jpg",
+    "canciones": [
+      {
+        "titulo": "Prólogo (Narrado)",
+        "duracion": "01:19",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/01%20-%20Pr%C3%B3logo%20%28Narrado%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Está Saliendo El Sol",
+        "duracion": "04:12",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/02%20-%20Esta%20Saliendo%20El%20Sol.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Volver a Casa (Album Version)",
+        "duracion": "03:51",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/03%20-%20Volver%20a%20Casa%20%28Album%20Version%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "De La Guitarra",
+        "duracion": "05:17",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/04%20-%20De%20La%20Guitarra.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Reggae Para Los Amigos",
+        "duracion": "05:00",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/05%20-%20Reggae%20Para%20Los%20Amigos.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Una Vela (Album Version)",
+        "duracion": "04:38",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/06%20-%20Una%20Vela%20%28Album%20Version%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Rodando Por Ahí",
+        "duracion": "04:43",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/07%20-%20Rodando%20Por%20Ahi.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "De A Ratitos",
+        "duracion": "03:18",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/08%20-%20De%20A%20Ratitos.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "No Tengo Ganas",
+        "duracion": "05:13",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/09%20-%20No%20Tengo%20Ganas.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Rock Del Vuelo 20773 (Album Version)",
+        "duracion": "02:44",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/10%20-%20Rock%20Del%20Vuelo%2020773%20%28Album%20Version%29.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Un Tema De Mierda",
+        "duracion": "04:08",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/11%20-%20Un%20Tema%20De%20Mierda.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Felicidad, Depresión",
+        "duracion": "07:29",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/12%20-%20Felicidad%2C%20Depresi%C3%B3n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Don Electrón",
+        "duracion": "03:36",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/13%20-%20Don%20Electr%C3%B3n.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Departamento Deshabitado",
+        "duracion": "05:54",
+        "url": "https://archive.org/download/intoxicados-no-es-solo-rock-and-roll/14%20-%20Departamento%20Deshabitado.mp3",
+        "letra": ""
+      }
+    ]
+  },
+      {
+    "id": "intoxicados_2005",
+    "artista": "Intoxicados",
+    "album": "Otro Día en el Planeta Tierra",
+    "anio": "2005",
+    "genero": "Rock",
+    "descripcion": "Tercer álbum de estudio de la banda argentina Intoxicados, lanzado en 2005, con éxitos como Nunca quise, Fuego y Señor Kioskero.",
+    "caratula": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/cover.jpg",
+    "canciones": [
+      {
+        "titulo": "Prólogo",
+        "duracion": "02:02",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/01%20-%20Pr%C3%B3logo.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Niña de Tilcara",
+        "duracion": "04:49",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/02%20-%20Ni%C3%B1a%20de%20Tilcara.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Nunca quise",
+        "duracion": "04:12",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/03%20-%20Nunca%20quise.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Las cosas que no se tocan",
+        "duracion": "03:29",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/04%20-%20Las%20cosas%20que%20no%20se%20tocan.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Fuiste lo mejor",
+        "duracion": "04:21",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/05%20-%20Fuiste%20lo%20mejor.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Una señal",
+        "duracion": "03:35",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/06%20-%20Una%20se%C3%B1al.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Te la vamos a dar",
+        "duracion": "06:06",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/07%20-%20Te%20la%20vamos%20a%20dar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Fuego",
+        "duracion": "04:15",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/08%20-%20Fuego.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Necesito",
+        "duracion": "03:49",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/09%20-%20Necesito.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Señor Kioskero",
+        "duracion": "03:14",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/10%20-%20Se%C3%B1or%20Kioskero.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Reggae para Mirtha",
+        "duracion": "04:22",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/11%20-%20Reggae%20para%20Mirtha.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Transan",
+        "duracion": "04:01",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/12%20-%20Transan.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Hermano Tolueno",
+        "duracion": "03:22",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/13%20-%20Hermano%20Tolueno.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Espero Que la Vida",
+        "duracion": "02:39",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/14%20-%20Espero%20Que%20la%20Vida.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Duérmete Niño",
+        "duracion": "05:54",
+        "url": "https://archive.org/download/intoxicados-otro-dia-en-el-planeta-tierra/15%20-%20Du%C3%A9rmete%20Ni%C3%B1o.mp3",
+        "letra": ""
+      }
+    ]
+  },
+      {
+    "id": "intoxicados_2008",
+    "artista": "Intoxicados",
+    "album": "El Exilio de las Especies (Thend)",
+    "anio": "2008",
+    "genero": "Rock",
+    "descripcion": "Cuarto y último álbum de estudio de la banda argentina Intoxicados, lanzado en 2008, con temas como Casi sin pensar, Pila pila y Noche con amigos.",
+    "caratula": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/cover.jpg",
+    "canciones": [
+      {
+        "titulo": "Bienvenidos Al Apocalipsis",
+        "duracion": "02:02",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/01%20-%20Bienvenidos%20Al%20Apocalipsis.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Comandante",
+        "duracion": "04:22",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/02%20-%20Comandante.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Noche Con Amigos",
+        "duracion": "04:17",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/03%20-%20Noche%20Con%20Amigos.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Pila Pila",
+        "duracion": "04:18",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/04%20-%20Pila%20Pila.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Me Vuelvo Al Sudeste",
+        "duracion": "02:05",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/05%20-%20Me%20Vuelvo%20Al%20Sudeste.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Quién Soy",
+        "duracion": "04:16",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/06%20-%20Quien%20Soy.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Un Secreto",
+        "duracion": "03:28",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/07%20-%20Un%20Secreto.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Casi Sin Pensar",
+        "duracion": "05:57",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/08%20-%20Casi%20Sin%20Pensar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Mayonesa",
+        "duracion": "04:05",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/09%20-%20Mayonesa.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Jaime Marrón",
+        "duracion": "03:12",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/10%20-%20Jaime%20Marron.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Del Mar",
+        "duracion": "05:07",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/11%20-%20Del%20Mar.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "África",
+        "duracion": "07:39",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/12%20-%20Africa.mp3",
+        "letra": ""
+      },
+      {
+        "titulo": "Himno A Bolaños",
+        "duracion": "03:48",
+        "url": "https://archive.org/download/intoxicados-el-exilio-de-las-especies/13%20-%20Himno%20A%20Bola%C3%B1os.mp3",
+        "letra": ""
+      }
+    ]
   }
+
+
+
+
 
 
 
