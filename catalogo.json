@@ -3197,7 +3197,109 @@
       "letra": ""
     }
   ]
+},
+    {
+  "id": "attaque-77-amen-1995",
+  "artista": "Attaque 77",
+  "album": "Amén!",
+  "anio": "1995",
+  "genero": "Punk Rock",
+  "descripcion": "Quinto álbum de estudio de la banda argentina Attaque 77, lanzado en 1995.",
+  "caratula": "https://archive.org/download/attaque-88-amen-1995/__ia_thumb.jpg",
+  "canciones": [
+    {
+      "titulo": "Ya sé",
+      "duracion": "2:12",
+      "url": "https://archive.org/download/attaque-88-amen-1995/01%20-%20Ya%20s%C3%A9.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "2 de abril",
+      "duracion": "4:34",
+      "url": "https://archive.org/download/attaque-88-amen-1995/02%20-%202%20de%20abril.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Santiago",
+      "duracion": "2:58",
+      "url": "https://archive.org/download/attaque-88-amen-1995/03%20-%20Santiago.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "El gran chaparral",
+      "duracion": "2:55",
+      "url": "https://archive.org/download/attaque-88-amen-1995/04%20-%20El%20gran%20chaparral.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "El perro",
+      "duracion": "2:39",
+      "url": "https://archive.org/download/attaque-88-amen-1995/05%20-%20El%20perro.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Degeí",
+      "duracion": "3:40",
+      "url": "https://archive.org/download/attaque-88-amen-1995/06%20-%20Dege%C3%AD.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Muerta",
+      "duracion": "2:19",
+      "url": "https://archive.org/download/attaque-88-amen-1995/07%20-%20Muerta.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Redemption song (Canción de redención)",
+      "duracion": "3:03",
+      "url": "https://archive.org/download/attaque-88-amen-1995/08%20-%20Redemption%20song%20%28Canci%C3%B3n%20de%20redenci%C3%B3n%29.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Ella",
+      "duracion": "3:45",
+      "url": "https://archive.org/download/attaque-88-amen-1995/10%20-%20Ella.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "El francotirador",
+      "duracion": "2:57",
+      "url": "https://archive.org/download/attaque-88-amen-1995/11%20-%20El%20francotirador.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Páginas pegadas",
+      "duracion": "2:50",
+      "url": "https://archive.org/download/attaque-88-amen-1995/12%20-%20P%C3%A1ginas%20pegadas.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Fábrica",
+      "duracion": "4:01",
+      "url": "https://archive.org/download/attaque-88-amen-1995/13%20-%20F%C3%A1brica.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Tres pájaros negros",
+      "duracion": "4:50",
+      "url": "https://archive.org/download/attaque-88-amen-1995/14%20-%20Tres%20p%C3%A1jaros%20negros.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Nací para perder (Born to lose)",
+      "duracion": "3:24",
+      "url": "https://archive.org/download/attaque-88-amen-1995/15%20-%20Nac%C3%AD%20para%20perder%20%28Born%20to%20lose%29.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Ya me aburrí",
+      "duracion": "4:48",
+      "url": "https://archive.org/download/attaque-88-amen-1995/16%20-%20Ya%20me%20aburr%C3%AD.mp3",
+      "letra": ""
+    }
+  ]
 }
+
 
 
 
