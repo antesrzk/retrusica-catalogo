@@ -3298,7 +3298,109 @@
       "letra": ""
     }
   ]
+},
+    {
+  "id": "attaque-77-un-dia-perfecto-1997",
+  "artista": "Attaque 77",
+  "album": "Un día perfecto",
+  "anio": "1997",
+  "genero": "Punk Rock",
+  "descripcion": "Sexto álbum de estudio de la banda argentina Attaque 77, lanzado en 1997.",
+  "caratula": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/__ia_thumb.jpg",
+  "canciones": [
+    {
+      "titulo": "Cambios",
+      "duracion": "1:54",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/01%20-%20Cambios.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Crecer",
+      "duracion": "3:44",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/02%20-%20Crecer.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Áspero",
+      "duracion": "2:36",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/03%20-%20%C3%81spero.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Piscis",
+      "duracion": "2:12",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/04%20-%20Piscis.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Cinco",
+      "duracion": "3:20",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/05%20-%20Cinco.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Onírico",
+      "duracion": "2:57",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/06%20-%20On%C3%ADrico.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Luz",
+      "duracion": "2:35",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/07%20-%20Luz.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Ángel",
+      "duracion": "3:29",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/08%20-%20%C3%81ngel.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Alivio",
+      "duracion": "3:23",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/09%20-%20Alivio.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Qué vas",
+      "duracion": "2:36",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/10%20-%20Qu%C3%A9%20vas.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Filo",
+      "duracion": "3:10",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/11%20-%20Filo.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Jumper",
+      "duracion": "1:33",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/12%20-%20Jumper.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Mensaje",
+      "duracion": "2:16",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/13%20-%20Mensaje.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Héroe",
+      "duracion": "2:23",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/14%20-%20H%C3%A9roe.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Numancia",
+      "duracion": "3:44",
+      "url": "https://archive.org/download/attaque-77-un-dia-perfecto-1997/15%20-%20Numancia.mp3",
+      "letra": ""
+    }
+  ]
 }
+
 
 
 
