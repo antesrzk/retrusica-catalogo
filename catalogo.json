@@ -3399,7 +3399,121 @@
       "letra": ""
     }
   ]
+},
+    {
+  "id": "attaque-77-otras-canciones-1998",
+  "artista": "Attaque 77",
+  "album": "Otras canciones",
+  "anio": "1998",
+  "genero": "Punk Rock",
+  "descripcion": "Séptimo álbum de estudio de la banda argentina Attaque 77, compuesto por versiones de clásicos.",
+  "caratula": "https://archive.org/download/01-perfeccion/A%20-%20Attaque-77-Otras-Canciones-Frontal.jpg",
+  "canciones": [
+    {
+      "titulo": "Perfección",
+      "duracion": "5:16",
+      "url": "https://archive.org/download/01-perfeccion/01%20-%20Perfecci%C3%B3n.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "El jorobadito",
+      "duracion": "3:14",
+      "url": "https://archive.org/download/01-perfeccion/02%20-%20El%20jorobadito.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Fotos de lily",
+      "duracion": "2:42",
+      "url": "https://archive.org/download/01-perfeccion/03%20-%20Fotos%20de%20lily.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Canción del adiós",
+      "duracion": "4:51",
+      "url": "https://archive.org/download/01-perfeccion/04%20-%20Canci%C3%B3n%20del%20adi%C3%B3s.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Cinco estrellas",
+      "duracion": "2:08",
+      "url": "https://archive.org/download/01-perfeccion/05%20-%20Cinco%20estrellas.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Do you wanna dance",
+      "duracion": "1:50",
+      "url": "https://archive.org/download/01-perfeccion/06%20-%20Do%20you%20wanna%20dance.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Escucha tu corazón",
+      "duracion": "4:06",
+      "url": "https://archive.org/download/01-perfeccion/07%20-%20Escucha%20tu%20coraz%C3%B3n.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "La colina de la vida",
+      "duracion": "4:19",
+      "url": "https://archive.org/download/01-perfeccion/08%20-%20La%20colina%20de%20la%20vida.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Un poco de respeto",
+      "duracion": "3:37",
+      "url": "https://archive.org/download/01-perfeccion/09%20-%20Un%20poco%20de%20respeto.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Callejero",
+      "duracion": "4:51",
+      "url": "https://archive.org/download/01-perfeccion/10%20-%20Callejero.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Amigo - White trash",
+      "duracion": "4:14",
+      "url": "https://archive.org/download/01-perfeccion/11%20-%20Amigo%20-%20White%20trash.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "No me arrepiento de éste amor",
+      "duracion": "3:48",
+      "url": "https://archive.org/download/01-perfeccion/12%20-%20No%20me%20arrepiento%20de%20%C3%A9ste%20amor.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Soy rebelde",
+      "duracion": "2:40",
+      "url": "https://archive.org/download/01-perfeccion/13%20-%20Soy%20rebelde.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Dame, dame, dame",
+      "duracion": "3:37",
+      "url": "https://archive.org/download/01-perfeccion/14%20-%20Dame%2C%20dame%2C%20dame.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "A galopar",
+      "duracion": "2:19",
+      "url": "https://archive.org/download/01-perfeccion/15%20-%20A%20galopar.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Beat on the brat",
+      "duracion": "4:04",
+      "url": "https://archive.org/download/01-perfeccion/16%20-%20Beat%20on%20the%20brat.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Otras canciones - Sweet dreams - La bestia pop - Prófugos",
+      "duracion": "3:58",
+      "url": "https://archive.org/download/01-perfeccion/17%20-%20Otras%20canciones%20-%20Sweet%20dreams%20-%20La%20bestia%20pop%20-%20Pr%C3%B3fugos.mp3",
+      "letra": ""
+    }
+  ]
 }
+
 
 
 
