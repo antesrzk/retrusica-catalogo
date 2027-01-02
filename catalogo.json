@@ -3512,7 +3512,133 @@
       "letra": ""
     }
   ]
+},
+    {
+  "id": "chancho-en-piedra-rindanse-terricolas-1998",
+  "artista": "Chancho en Piedra",
+  "album": "Ríndanse Terrícolas",
+  "anio": "1998",
+  "genero": "Funk Rock",
+  "descripcion": "Tercer álbum de estudio de la banda chilena Chancho en Piedra, lanzado en 1998.",
+  "caratula": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/Chancho%20En%20Piedra%20-%20R%C3%ADndanse%20Terr%C3%ADcolas.jpg",
+  "canciones": [
+    {
+      "titulo": "La Gran Pregunta",
+      "duracion": "0:41",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/01%20La%20Gran%20Pregunta.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Moscardón",
+      "duracion": "3:12",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/02%20Moscard%C3%B3n.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Solo Contra el Mundo",
+      "duracion": "4:54",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/03%20Solo%20Contra%20el%20Mundo.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Volantín",
+      "duracion": "4:31",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/04%20Volant%C3%ADn.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Ríndanse Terrícolas",
+      "duracion": "0:18",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/05%20R%C3%ADndanse%20Terr%C3%ADcolas.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Yakuza",
+      "duracion": "3:15",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/06%20Yakuza.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Discojapi",
+      "duracion": "4:45",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/07%20Discojapi.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "¿Qué puedo hacer?",
+      "duracion": "0:37",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/08%20%C2%BFQu%C3%A9%20puedo%20hacer.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Somos los Sin Onda",
+      "duracion": "3:06",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/09%20Somos%20los%20Sin%20Onda.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Oshcokota",
+      "duracion": "4:58",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/10%20Oshcokota.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "La Granja de los Súper Bebés",
+      "duracion": "5:02",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/11%20La%20Granja%20de%20los%20S%C3%BAper%20Beb%C3%A9s.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Cambio Total",
+      "duracion": "4:30",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/12%20Cambio%20Total.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Mandinga",
+      "duracion": "8:19",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/13%20Mandinga.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Marvin Moe",
+      "duracion": "0:10",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/14%20Marvin%20Moe.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Ratones de Cola Pelá",
+      "duracion": "3:02",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/15%20Ratones%20de%20Cola%20Pel%C3%A1.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "No Joda",
+      "duracion": "2:19",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/16%20No%20Joda.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Hermano Maynard",
+      "duracion": "0:16",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/17%20Hermano%20Maynard.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Locura Espacial",
+      "duracion": "3:15",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/18%20Locura%20Espacial.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Voy a Resucitar",
+      "duracion": "7:21",
+      "url": "https://archive.org/download/chancho-en-piedra-rindanse-terricolas-CD-Equivocado/19%20Voy%20a%20Resucitar.mp3",
+      "letra": ""
+    }
+  ]
 }
+
 
 
 
