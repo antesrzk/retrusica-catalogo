@@ -3108,7 +3108,97 @@
         "letra": ""
       }
     ]
-  }
+  },
+    {
+  "id": "attaque-77-todo-esta-al-reves-1993",
+  "artista": "Attaque 77",
+  "album": "Todo está al revés",
+  "anio": "1993",
+  "genero": "Punk Rock",
+  "descripcion": "Cuarto álbum de estudio de la banda argentina Attaque 77, lanzado en 1993.",
+  "caratula": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/__ia_thumb.jpg",
+  "canciones": [
+    {
+      "titulo": "Pagar o morir",
+      "duracion": "2:06",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/01%20-%20Pagar%20o%20morir.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Vida monótona",
+      "duracion": "1:24",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/02%20-%20Vida%20mon%C3%B3tona.mp3g",
+      "letra": ""
+    },
+    {
+      "titulo": "Héroe de nadie",
+      "duracion": "2:03",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/03%20-%20H%C3%A9roe%20de%20nadie.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Yo combatí la ley",
+      "duracion": "1:40",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/04%20-%20Yo%20combat%C3%AD%20la%20ley.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Ladrón",
+      "duracion": "1:33",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/05%20-%20Ladr%C3%B3n.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Alcohol y desorden",
+      "duracion": "2:21",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/06%20-%20Alcohol%20y%20desorden.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Todo está al revés",
+      "duracion": "1:49",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/07%20-%20Todo%20est%C3%A1%20al%20rev%C3%A9s.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Flores robadas",
+      "duracion": "2:16",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/08%20-%20Flores%20robadas.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "15 segundos",
+      "duracion": "0:15",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/09%20-%2015%20segundos.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "4° poder",
+      "duracion": "1:49",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/10%20-%204%C2%B0%20poder.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Alza tu voz",
+      "duracion": "1:49",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/11%20-%20Alza%20tu%20voz.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "Guerra en el complejo",
+      "duracion": "1:33",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/12%20-%20Guerra%20en%20el%20complejo.mp3",
+      "letra": ""
+    },
+    {
+      "titulo": "H.I.V.",
+      "duracion": "2:38",
+      "url": "https://archive.org/download/attaque-77-todo-esta-al-reves-1993/13%20-%20H.I.V..mp3",
+      "letra": ""
+    }
+  ]
+}
+
 
 
     
